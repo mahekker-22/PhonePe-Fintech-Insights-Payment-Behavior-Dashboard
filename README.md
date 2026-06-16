@@ -3,6 +3,9 @@
 An interactive Power BI data analytics solution that provides deep, actionable insights into digital payment trends, transaction efficiencies, and consumer demographics. This project parses, models, and visualizes core fintech KPIs—including transaction success rates, temporal usage patterns, and age-segment contributions—to showcase how digital financial services are powering modern transaction ecosystems.
 
 ---
+## ⚠️ Important Disclaimer & Usage Policy
+*   **Portfolio Use Only:** This project is developed strictly for personal portfolio, educational, and academic demonstration purposes. It highlights skills in data analytics, financial modeling, and data visualization.
+*   **Logo & Branding:** Any logos, trademarks, or brand names (including PhonePe) used within this repository or associated dashboards belong entirely to their respective owners. Their inclusion is purely for aesthetic representation and context within a personal portfolio project; it does not imply any official affiliation, sponsorship, or endorsement by the company.
 
 ## 📊 Project Overview
 <img width="1897" height="902" alt="image" src="https://github.com/user-attachments/assets/70ea8124-2dfd-4575-b013-ec2b37e28162" />
@@ -28,7 +31,3 @@ This analytics suite tracks **101K Total Transactions** amounting to a **Total T
 * **Design Framework:** Clean, high-contrast, professional UI featuring optimized dark-canvas templates paired with custom UI assets and thematic accent color structures.
 * **Core Logic Engine:** Advanced DAX (Data Analysis Expressions) metrics calculating active transaction health, temporal ratios, and moving averages.
 
----
-## ⚠️ Important Disclaimer & Usage Policy
-*   **Portfolio Use Only:** This project is developed strictly for personal portfolio, educational, and academic demonstration purposes. It highlights skills in data analytics, financial modeling, and data visualization.
-*   **Logo & Branding:** Any logos, trademarks, or brand names (including PhonePe) used within this repository or associated dashboards belong entirely to their respective owners. Their inclusion is purely for aesthetic representation and context within a personal portfolio project; it does not imply any official affiliation, sponsorship, or endorsement by the company.
